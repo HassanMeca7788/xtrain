@@ -1,0 +1,49 @@
+print(data.tail(5))
+
+print(data.describe())
+
+print(data.duplicated().sum())
+
+print(data.isnull().sum())
+
+91-
+
+93-
+
+1qq3q1
+
+low-q1-(iq 1.5)
+
+upq3+ (iq 1.5)
+
+ddata.iloc[(data>-low)&(data<-up)]
+
+sb.boxplot(d)
+
+se SimpleImputer(missing_values-np.nan, strategy most_frequent')
+
+se.fit(data[['age', 'days_on_platform', 'gender']])
+
+data[['age', 'days_on_platform', 'gender']]-se.transform(data[['age', 'days_on_platform', 'gender']])
+
+print(data.isnull().sum())
+
+enc LabelEncoder()
+
+enc.fit(data['gender'])
+
+data['gender']=enc.transform(data['gender'])
+
+print(enc.classes_)
+
+enc.fit(data['city'])
+
+data['city']-enc.transform(data['city'])
+
+print(enc.classes_)
+
+x-data.iloc[:,:-1).values ​​y-data.iloc[:,-1].values
+
+X_train, X_test, y train, y test train_test_split(x, y, test size 8.2, random_state - 42)
+
+print(X_test)t

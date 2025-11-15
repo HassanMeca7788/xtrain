@@ -1,0 +1,57 @@
+from sklearn.impute import SimpleImputer
+
+from sklearn.preprocessing import LabelEncoder
+
+from sklearn.model_selection import train_test_split
+
+import pandas as pd
+
+import numpy as np
+
+import seaborn as sb
+
+data pd.read_csv("clv_data.csv")
+
+print(data.dtypes)
+
+print(data.shape)
+
+print(data.head(5))
+
+print(data.tail(5))
+
+print(data.describe())
+
+print(data.duplicated().sum())
+
+print(data.isnull().sum())
+
+qi -
+
+iq q3 q1
+
+low-qi-(iq 1.5)
+
+upq3+ (iq 1.5)
+
+d data.iloc[(data>-low)&(data<-up)]
+
+sb.boxplot(d)
+
+se SimpleImputer(missing_values-np.nan, strategy='most_frequent')
+
+se.fit(data[['age', 'days_on_platform', 'gender']])
+
+data[['age', 'days_on_platform', 'gender']]-se.transform(data[['age', 'days_on_platform', 'gender' ]])
+
+print(data.isnull().sum())
+
+enc LabelEncoder()
+
+enc.fit(data['gender'])
+
+data['gender']-enc.transform(data['gender'])[
+
+print(enc.classes)
+
+enc.fit(data['city'])
